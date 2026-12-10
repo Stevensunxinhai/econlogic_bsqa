@@ -1,0 +1,95 @@
+{
+  "benchmark_version": "EconLogic-BSQA v3 (Constant-Cardinality 4R x 4E, Strict 8/8 Cross-Family Frontier Gate)",
+  "curation_source": "Original EconLogicQA (Quan & Liu, EMNLP Findings 2024)",
+  "models_used": {
+    "stage1a_domain_screen": "openai:gpt-6.2-astra",
+    "stage1b_synthesis_and_1pass_repair": "openai:gpt-6.2-astra",
+    "stage3_blind_verifier_a": "qwen:kimi/kimi-k3.1-pro",
+    "stage3_blind_verifier_b": "qwen:glm-5.3"
+  },
+  "raw_econlogicqa_sources_total": 650,
+  "raw_econlogicqa_sources_by_split": {
+    "train": 390,
+    "val": 130,
+    "test": 130
+  },
+  "stage1a_enterprise_kept_sources": 460,
+  "retained_strict_8_of_8_cohorts": 393,
+  "repaired_via_1pass_feedback_cohorts": 133,
+  "variants_per_cohort": 8,
+  "total_retained_instances": 3144,
+  "rejection_breakdown": {
+    "stage1a_filtered_non_enterprise_source": 190,
+    "stage2_gate:Source proper-noun stem 'world' leaked in train_7_full_": 1,
+    "stage3_rejected_7_of_8": 22,
+    "stage2_gate:Source proper-noun stem 'world' leaked in train_31_full": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'admin' -> 'adminis": 11,
+    "stage2_gate:Truncated source proper-noun prefix 'commi' -> 'commitm": 6,
+    "stage2_gate:Source proper-noun stem 'world' leaked in train_118_ful": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'initi' -> 'initiat": 2,
+    "stage2_gate:Source proper-noun stem 'world' leaked in train_146_ful": 1,
+    "stage3_rejected_6_of_8": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'state' -> 'stated'": 2,
+    "stage2_gate:Truncated source proper-noun prefix 'inter' -> 'interna": 1,
+    "stage2_gate:Source proper-noun stem 'internal' leaked in train_192_": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'indus' -> 'industr": 2,
+    "stage2_gate:Truncated source proper-noun prefix 'progr' -> 'progres": 1,
+    "stage2_gate:Source proper-noun stem 'world' leaked in train_306_ful": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'servi' -> 'service": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'direc' -> 'directi": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'opera' -> 'operati": 1,
+    "stage2_gate:Source proper-noun stem 'internal' leaked in val_31_ful": 1,
+    "stage2_gate:Precedence override phrase leaked inside competing_mand": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'curre' -> 'current": 1,
+    "stage2_gate:Source proper-noun stem 'world' leaked in val_100_full_": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'princ' -> 'princip": 1,
+    "stage2_gate:Normative modal 'authorizes' leaked inside non-threshol": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'conti' -> 'conting": 1,
+    "stage2_gate:Source proper-noun stem 'internal' leaked in test_46_fu": 1,
+    "stage2_gate:Source proper-noun stem 'industry' leaked in test_60_fu": 1,
+    "stage2_gate:Truncated source proper-noun prefix 'gover' -> 'governa": 1
+  },
+  "candidate_stage3_verifier_exact_agreement_pct": 99.55,
+  "candidate_stage3_verifier_cohens_kappa": 0.9937,
+  "retained_verifier_exact_agreement_pct": 100.0,
+  "retained_verifier_cohens_kappa": 1.0,
+  "retained_verifier_gwets_ac1": 1.0,
+  "retained_verifier_krippendorffs_alpha": 1.0,
+  "both_verifiers_unanimous_with_symbolic_gold_pct": 100.0,
+  "retained_by_condition": {
+    "full_context": 393,
+    "disqualifying_evidence": 393,
+    "counterintuitive_rule": 393,
+    "missing_evidence": 393,
+    "ambiguous_evidence": 393,
+    "sequential_reveal_early": 393,
+    "missing_rule": 393,
+    "policy_conflict": 393
+  },
+  "retained_by_gold": {
+    "A": 393,
+    "B": 786,
+    "C": 1179,
+    "D": 786
+  },
+  "retained_by_natural_polarity": {
+    "proceed": 3144
+  },
+  "retained_by_split": {
+    "train": 1760,
+    "val": 664,
+    "test": 720
+  },
+  "surface_shortcut_audit": {
+    "n_instances": 3144,
+    "unique_qa_texts": 3144,
+    "exact_duplicate_qa_texts": 0,
+    "cardinality_shapes_distribution": {
+      "4R_x_4E": 3144
+    },
+    "cardinality_gold_mutual_info_bits": 0.0,
+    "majority_class_baseline_pct": 37.5,
+    "legacy_v2_surface_heuristic_accuracy_pct": 37.47,
+    "gain_over_majority_baseline_pct": -0.03
+  }
+}
