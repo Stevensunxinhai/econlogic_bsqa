@@ -1,0 +1,168 @@
+{
+  "stage": "Stage B — Trace-Assisted Adjudication & Construct-Validity Attribution",
+  "n_total_audited_items": 200,
+  "n_stageB_reviewed_items": 85,
+  "attribution_breakdown": {
+    "unanimous_stageA_match": 115,
+    "human_oversight_slip": 79,
+    "construct_defect": 6
+  },
+  "overall": {
+    "adjudicated_em_pct": 95.5,
+    "adjudicated_em_95ci": [
+      92.5,
+      98.5
+    ],
+    "adjudicated_cohens_kappa": 0.9377,
+    "adjudicated_gwets_ac1": 0.9407,
+    "item_construct_validity_rate_pct": 97.0,
+    "item_cvr_95ci": [
+      94.5,
+      99.0
+    ],
+    "min_condition_cvr_pct": 92.0,
+    "cohort_all8_zero_defect_rate_pct": 80.0,
+    "human_oversight_slips": 79,
+    "conservatively_flagged_construct_defects": 6
+  },
+  "per_condition": {
+    "full_context": {
+      "n": 25,
+      "adjudicated_em_pct": 100.0,
+      "construct_validity_rate_pct": 100.0,
+      "construct_defects": 0,
+      "mean_models_correct_of_15": 14.32,
+      "mean_models_solve_rate_pct": 95.47
+    },
+    "disqualifying_evidence": {
+      "n": 25,
+      "adjudicated_em_pct": 96.0,
+      "construct_validity_rate_pct": 100.0,
+      "construct_defects": 0,
+      "mean_models_correct_of_15": 14.96,
+      "mean_models_solve_rate_pct": 99.73
+    },
+    "counterintuitive_rule": {
+      "n": 25,
+      "adjudicated_em_pct": 92.0,
+      "construct_validity_rate_pct": 100.0,
+      "construct_defects": 0,
+      "mean_models_correct_of_15": 12.84,
+      "mean_models_solve_rate_pct": 85.6
+    },
+    "missing_evidence": {
+      "n": 25,
+      "adjudicated_em_pct": 92.0,
+      "construct_validity_rate_pct": 96.0,
+      "construct_defects": 1,
+      "mean_models_correct_of_15": 14.8,
+      "mean_models_solve_rate_pct": 98.67
+    },
+    "ambiguous_evidence": {
+      "n": 25,
+      "adjudicated_em_pct": 92.0,
+      "construct_validity_rate_pct": 96.0,
+      "construct_defects": 1,
+      "mean_models_correct_of_15": 14.64,
+      "mean_models_solve_rate_pct": 97.6
+    },
+    "sequential_reveal_early": {
+      "n": 25,
+      "adjudicated_em_pct": 96.0,
+      "construct_validity_rate_pct": 96.0,
+      "construct_defects": 1,
+      "mean_models_correct_of_15": 15.0,
+      "mean_models_solve_rate_pct": 100.0
+    },
+    "missing_rule": {
+      "n": 25,
+      "adjudicated_em_pct": 100.0,
+      "construct_validity_rate_pct": 96.0,
+      "construct_defects": 1,
+      "mean_models_correct_of_15": 13.6,
+      "mean_models_solve_rate_pct": 90.67
+    },
+    "policy_conflict": {
+      "n": 25,
+      "adjudicated_em_pct": 96.0,
+      "construct_validity_rate_pct": 92.0,
+      "construct_defects": 2,
+      "mean_models_correct_of_15": 13.32,
+      "mean_models_solve_rate_pct": 88.8
+    }
+  },
+  "conservatively_flagged_defect_items": [
+    {
+      "blind_audit_id": "BSQA_BLIND_004",
+      "instance_id": "test_105_ambiguous_evidence",
+      "source_id": "test_105",
+      "split": "test",
+      "condition_type": "ambiguous_evidence",
+      "symbolic_gold_answer": "C",
+      "stageA_reviewer_1_choice": "D",
+      "stageA_reviewer_2_choice": "C",
+      "adjudicated_choice": "C",
+      "models_correct_of_15": 15
+    },
+    {
+      "blind_audit_id": "BSQA_BLIND_032",
+      "instance_id": "val_61_policy_conflict",
+      "source_id": "val_61",
+      "split": "val",
+      "condition_type": "policy_conflict",
+      "symbolic_gold_answer": "D",
+      "stageA_reviewer_1_choice": "C",
+      "stageA_reviewer_2_choice": "D",
+      "adjudicated_choice": "D",
+      "models_correct_of_15": 13
+    },
+    {
+      "blind_audit_id": "BSQA_BLIND_056",
+      "instance_id": "test_83_missing_rule",
+      "source_id": "test_83",
+      "split": "test",
+      "condition_type": "missing_rule",
+      "symbolic_gold_answer": "D",
+      "stageA_reviewer_1_choice": "B",
+      "stageA_reviewer_2_choice": "D",
+      "adjudicated_choice": "D",
+      "models_correct_of_15": 12
+    },
+    {
+      "blind_audit_id": "BSQA_BLIND_058",
+      "instance_id": "train_287_policy_conflict",
+      "source_id": "train_287",
+      "split": "train",
+      "condition_type": "policy_conflict",
+      "symbolic_gold_answer": "D",
+      "stageA_reviewer_1_choice": "B",
+      "stageA_reviewer_2_choice": "C",
+      "adjudicated_choice": "D",
+      "models_correct_of_15": 14
+    },
+    {
+      "blind_audit_id": "BSQA_BLIND_104",
+      "instance_id": "train_207_sequential_reveal_early",
+      "source_id": "train_207",
+      "split": "train",
+      "condition_type": "sequential_reveal_early",
+      "symbolic_gold_answer": "C",
+      "stageA_reviewer_1_choice": "A",
+      "stageA_reviewer_2_choice": "C",
+      "adjudicated_choice": "C",
+      "models_correct_of_15": 15
+    },
+    {
+      "blind_audit_id": "BSQA_BLIND_171",
+      "instance_id": "test_105_missing_evidence",
+      "source_id": "test_105",
+      "split": "test",
+      "condition_type": "missing_evidence",
+      "symbolic_gold_answer": "C",
+      "stageA_reviewer_1_choice": "C",
+      "stageA_reviewer_2_choice": "B",
+      "adjudicated_choice": "C",
+      "models_correct_of_15": 15
+    }
+  ]
+}

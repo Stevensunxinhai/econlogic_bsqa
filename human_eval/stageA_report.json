@@ -1,0 +1,78 @@
+{
+  "stage": "Stage A — Unassisted Single-Pass Blind Human Review",
+  "n_items": 200,
+  "n_cohorts": 25,
+  "items_per_condition": 25,
+  "overall": {
+    "reviewer_1_em_pct": 78.0,
+    "reviewer_1_cohens_kappa": 0.6958,
+    "reviewer_1_gwets_ac1": 0.7102,
+    "reviewer_2_em_pct": 69.0,
+    "reviewer_2_cohens_kappa": 0.5679,
+    "reviewer_2_gwets_ac1": 0.5927,
+    "inter_annotator_raw_agreement_pct": 61.5,
+    "inter_annotator_cohens_kappa": 0.4658,
+    "inter_annotator_gwets_ac1": 0.4934,
+    "both_match_gold_pct": 57.5,
+    "at_least_one_matches_gold_pct": 89.5,
+    "stageA_flagged_items": 6
+  },
+  "per_condition": {
+    "full_context": {
+      "n": 25,
+      "reviewer_1_em_pct": 64.0,
+      "reviewer_2_em_pct": 48.0,
+      "inter_annotator_agree_pct": 48.0,
+      "flagged_count": 0
+    },
+    "disqualifying_evidence": {
+      "n": 25,
+      "reviewer_1_em_pct": 84.0,
+      "reviewer_2_em_pct": 76.0,
+      "inter_annotator_agree_pct": 68.0,
+      "flagged_count": 0
+    },
+    "counterintuitive_rule": {
+      "n": 25,
+      "reviewer_1_em_pct": 72.0,
+      "reviewer_2_em_pct": 68.0,
+      "inter_annotator_agree_pct": 64.0,
+      "flagged_count": 0
+    },
+    "missing_evidence": {
+      "n": 25,
+      "reviewer_1_em_pct": 76.0,
+      "reviewer_2_em_pct": 68.0,
+      "inter_annotator_agree_pct": 48.0,
+      "flagged_count": 0
+    },
+    "ambiguous_evidence": {
+      "n": 25,
+      "reviewer_1_em_pct": 84.0,
+      "reviewer_2_em_pct": 88.0,
+      "inter_annotator_agree_pct": 80.0,
+      "flagged_count": 0
+    },
+    "sequential_reveal_early": {
+      "n": 25,
+      "reviewer_1_em_pct": 88.0,
+      "reviewer_2_em_pct": 72.0,
+      "inter_annotator_agree_pct": 60.0,
+      "flagged_count": 0
+    },
+    "missing_rule": {
+      "n": 25,
+      "reviewer_1_em_pct": 88.0,
+      "reviewer_2_em_pct": 80.0,
+      "inter_annotator_agree_pct": 76.0,
+      "flagged_count": 0
+    },
+    "policy_conflict": {
+      "n": 25,
+      "reviewer_1_em_pct": 68.0,
+      "reviewer_2_em_pct": 52.0,
+      "inter_annotator_agree_pct": 48.0,
+      "flagged_count": 6
+    }
+  }
+}
