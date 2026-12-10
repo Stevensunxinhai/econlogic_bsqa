@@ -1,0 +1,17 @@
+{
+  "name": "econlogic-bsqa",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "eval:decision": "node --use-env-proxy --env-file=.env.local --import tsx evaluation/evaluate_jev_decisions.ts"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.6",
+    "ai": "^7.0.179",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}

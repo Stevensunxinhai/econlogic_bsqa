@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "EconLogic-BSQA: Benchmarking Closed-World Belief Sufficiency and Decision Commitment in LLMs and Probabilistic Decision Models"
+message: "If you use EconLogic-BSQA, its human audit reports, or the evaluation suite in your research, please cite this repository alongside the original EconLogicQA benchmark."
+type: dataset
+authors:
+  - family-names: "Sun"
+    given-names: "Xinhai"
+    orcid: "https://orcid.org/0009-0005-7405-5375"
+    affiliation: "Department of Management, Economics and Industrial Engineering, Politecnico di Milano; Saisuode (Shanghai) Intelligent Technology Co., Ltd. (Synthoid.ai)"
+  - family-names: "Negri"
+    given-names: "Elisa"
+    orcid: "https://orcid.org/0000-0002-0006-7497"
+    affiliation: "Department of Management, Economics and Industrial Engineering, Politecnico di Milano"
+repository-code: "https://github.com/Stevensunxinhai/econlogic_bsqa"
+url: "https://github.com/Stevensunxinhai/econlogic_bsqa"
+license: "Apache-2.0"
+keywords:
+  - "belief sufficiency"
+  - "closed-world reasoning"
+  - "selective abstention"
+  - "large language models"
+  - "probabilistic decision models"
+  - "benchmark"
+references:
+  - type: conference-paper
+    title: "EconLogicQA: A Question-Answering Benchmark for Evaluating Large Language Models in Economic Sequential Reasoning"
+    authors:
+      - family-names: "Quan"
+        given-names: "Yinzhu"
+      - family-names: "Liu"
+        given-names: "Zefang"
+    collection-title: "Findings of the Association for Computational Linguistics: EMNLP 2024"
+    year: 2024
+    start: 2273
+    end: 2282
+    publisher:
+      name: "Association for Computational Linguistics"

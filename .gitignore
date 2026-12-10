@@ -1,0 +1,29 @@
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node / TypeScript
+node_modules/
+npm-debug.log*
+
+# Local raw evaluation outputs & temporary pipeline caches
+evaluation/results/
+analysis/figures/
+dataset/_*_cache.json
+*.tmp
+*.log
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
